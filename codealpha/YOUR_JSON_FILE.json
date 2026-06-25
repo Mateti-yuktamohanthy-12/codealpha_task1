@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "cloudredundancy-guard",
+  "private_key_id": "126910cc1814a359397fab87525a6375a46e52b6",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQDoX1zO0TSAPY8Y\nMQS74QvZIsU6tI8vHddWXsXe+ZAvQ+e/IGs8e2j94beZOQAqSikDesRtVcST/iYq\nidP3Gh4xJNDjLgUIkdwEFvqHDfyP/dFth2ZygvQm8yBLGBuXl/0WYCY4X9+hM8HO\nkK+1s68LfyuFO6dTTAUntnxbfdA/8eayvsY95If/E0Dmq6PRLFrykhgDKxLJU0O9\n1zIegwiZF2SSDjJZNJYSusXIeowU0mSuX2ZVgtF8eMCbUq49SuDqDhU13+wkpv6Y\nQyKxCLg810fBASJuIk1Y7FCiPwg17N6/9kE35Z5Oi7+TY6h8nm6woyo7slCwOIwS\ns0D31/yVAgMBAAECggEAE0yQRbEEXj4+mzC/Buea9062+Lg0SCJ/VvIKFwm9Gt/V\n6H7FyUEqqCNN/1DHnbuJCnvwwm/kIrJx8wh9bUFjDovTOXsB+gM7Na++4OadekwH\nT8R2Er6jjnSU0wfOitmZsHkN05LK3PWSfBhyL3Ib8KWANNGOhRGEQBcc3vBlElpZ\nXYSKXM35ERygkwJ/4Lx/wVb3ogc1c6fvSgNM+A1OeQw9+30A291ldb2VXLl0UJNg\nQIcNUkovj9Ae+xsB31ToILrBO8m/wS6IIntqrt5qXmhq+RRi7vrqn0jl5U0fONHf\ndL6sZn6YHYjhRkMwH9Fw0nyG94h/3jB0YvMDyTHExQKBgQD2vRoSfK5xTfpmWJ+Y\nEWSAFYiOAfxYQWZKVYBrgAUjZo9YHK9z6Muo5wQGv0fRpwMZQuS/FWXWttXDx6lm\nIiaWKW2W94GEkPjTFzrt0bNCSmGzXdU+zIgJoaamVl0baOjcJmWw7WssaxIyQAAg\n7kNEw/OiW1cBUZ+S47RHoaDWLwKBgQDxGDeLYmCQvPa4/Y79oNC4lYNnDzSt4q5U\nOwTAWN7CJCccyqQx9UQJknqKD/rB29WO3pnv8nwuXf25RuRzOB/Za5jUGaMMDdu6\n3A/RbnNEtkRpkGZxy1/2YmZ8Vf5m/rmXVfjsO3md27bwXsvIghnaHPjVbketr2KH\nfHC2Qg8sewKBgHtEC9NykJ+waklZOxn4jnHi0B7J5SyeN6EpSAfspCSEZ1aItiq9\nAYn3J67LPvEBc+3Z2neQFBmJrA+sHvgUVZytQ7+pFP6KgpTKxTjsi5axnE/Er/U4\nrznIlX4CJW+9IKBjWmhipClDsIqEKMxK3DZtgrj40uWoxoTW10j1+WknAoGAH2mz\nWwLfaBxm3SWUavF4IITCkTwG9h0R78Gc1d7+bzc8rWCt0iCN0910/+YjGv0kry/L\nyNrEWVo/w9M70tNeOvrs9727Y8eueINRwEzu0eYZtdNttaf1AepCRjMCKbNIxTIb\nc9Qv/WRySpFfZemlqqiZt11eE4BFizeoi+bBiV8CgYAKMhr2t6J5XMbGRK9IRjbP\nDzULCnAhCWmzubolVVn7TR+TcZquB3a6mBw3TdJuXknTyWpAEmlP7dD+y59T6VGy\nkRapWUnWwRs+fAchsMbtpQW7Pog1Z54VHliBXjetCJ1oabJX0LrR6jU0nS95dQAx\nwhA1714hPzHmLi4VxhRR/A==\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@cloudredundancy-guard.iam.gserviceaccount.com",
+  "client_id": "113773059711026215542",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40cloudredundancy-guard.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
